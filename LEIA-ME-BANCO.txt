@@ -1,0 +1,17 @@
+GERMAX - SITE COM BANCO DE DADOS (Supabase)
+============================================
+1) Crie conta grátis em https://supabase.com > New Project (nome: germax, senha forte, região South America)
+2) No projeto: SQL Editor > New query > cole TODO o arquivo banco-supabase.sql > Run
+   Isso cria as tabelas: usuarios e cotacoes
+3) Project Settings > API > copie Project URL e anon key
+4) Abra config.js e cole nos dois campos SUPABASE_URL e SUPABASE_ANON_KEY
+5) Abra index.html - pronto! Agora:
+   - Criar conta salva em public.usuarios no banco
+   - Entrar busca no banco
+   - Cotação salva em public.cotacoes no banco
+   - Minha área lê as cotações do banco
+   - Lembrar de mim continua funcionando
+6) Para ver os dados: no Supabase > Table Editor > usuarios / cotacoes
+
+SEM CONFIGURAR (ainda): o site funciona em modo local, só para testar.
+COM CONFIGURADO: tudo vai para o banco online, em qualquer celular/computador.
